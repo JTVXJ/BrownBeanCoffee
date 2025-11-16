@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Brown Bean Coffee Shop</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap" style="max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between">
+      <div class="brand">Brown Bean Coffee</div>
+      <nav class="navlinks">
+        <a href="index.html">Home</a>
+        <a href="menu.html" style="display:none">Menu (old)</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="offers.html">Offers</a>
+        <a href="order.html">Order</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://www.instagram.com/brown.bean.coffee1/" target="_blank">Instagram</a>
+      </nav>
+      <div class="controls">
+        <button id="darkToggle" class="btn btn-small">Dark Mode</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-card">
+        <h1>Welcome to Brown Bean</h1>
+        <div class="animated-sub"></div>
+        <p style="color:var(--muted);margin-top:12px">
+          A student-friendly cafe with specialty roasts, comfy seating, and strong Wi-Fi.
+          Perfect for study sessions, meetups, or a quiet morning.
+        </p>
+        <ul style="margin-top:14px">
+          <li>Freshly roasted beans weekly</li>
+          <li>Student discounts every Tuesday</li>
+          <li>Local pastries & vegan options</li>
+        </ul>
+        <div style="margin-top:16px">
+          <a class="btn" href="order.html">Order Online</a>
+          <a class="btn ghost" href="offers.html" style="margin-left:10px">See Offers</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="carousel card" style="overflow:hidden;">
+  		<img src="latte-art.jpg" alt="Latte Art">
+		<img src="roasted-cofee-beans.jpg" alt="Roasted Coffee Beans">
+  		<img src="iced-coffee.jpg" alt="Iced Coffee">
+        </div>
+      </div>
+    </section>
+
+    <section class="section grid-2">
+      <div class="card">
+        <h2>Our Best-Sellers (List)</h2>
+        <ol>
+          <li>Cappuccino — classic foam</li>
+          <li>Caramel Latte — sweet & creamy</li>
+          <li>Mocha — chocolate + espresso</li>
+          <li>Iced Americano — bold & cool</li>
+        </ol>
+        <p style="color:var(--muted)">See full menu and prices on the Order page.</p>
+      </div>
+
+      <aside class="card">
+        <h3>Visit Us</h3>
+        <p><strong>Address:</strong> 123 Brew Street, Georgetown</p>
+        <p><strong>Hours:</strong></p>
+        <ul>
+          <li>Mon–Fri: 7am – 7pm</li>
+          <li>Sat: 8am – 6pm</li>
+          <li>Sun: Closed</li>
+        </ul>
+        <p><a href="https://www.google.com/maps" target="_blank" class="btn ghost">Open Map</a></p>
+      </aside>
+    </section>
+
+    <section class="section">
+      <h2>Quick Gallery</h2>
+      <div class="gallery-grid">
+	<img src="roasted-cofee-beans.jpg" alt="Roasted Coffee Beans">
+        <img src="muffins.jpg" alt="Muffins">
+        <img src="mocha-latte.jpg" alt="Mocha Latte">
+        <img src="latte-art.jpg" alt="Latte Art">
+        <img src="latte.jpg" alt="Latte">
+        <img src="iced-coffee.jpg" alt="Iced Coffee">
+        <img src="croissant.jpg" alt="Croissant">
+        <img src="coffees-shop.jpg" alt="Coffee Shop">
+        <img src="caramel-latte.jpg" alt="Caramel Latte">
+      </div>
+      <p style="margin-top:12px"><a class="btn" href="gallery.html">Browse Gallery</a></p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container card">
+      <small>© 2025 Brown Bean Coffee Shop • Built for UGC 1101 project</small>
+    </div>
+  </footer>
+
+  <!-- popup container (scripts.js will create one too) -->
+  <div class="popup" style="display:none">New drink added!</div>
+
+  <script src="scripts.js"></script>
+  <script>
+    // page-specific actions
+    // show a pop-up briefly to demonstrate interactivity
+    setTimeout(()=> showPopup('New seasonal drink: Pumpkin Spice Cold Brew!'), 1800);
+  </script>
+</body>
+</html>

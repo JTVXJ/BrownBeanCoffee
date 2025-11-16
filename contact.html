@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Contact - Brown Bean</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap" style="max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between">
+      <div class="brand">Brown Bean Coffee</div>
+      <nav class="navlinks">
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="offers.html">Offers</a>
+        <a href="order.html">Order</a>
+      </nav>
+      <div class="controls"><button id="darkToggle" class="btn">Dark Mode</button></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section card">
+      <h1>Contact Us</h1>
+      <p>Questions about an order, catering, or class packages? Send a message.</p>
+
+      <form id="contactForm" style="margin-top:12px">
+        <div class="form-row" style="margin-bottom:10px">
+          <input class="input" name="name" placeholder="Your name">
+          <input class="input" name="email" placeholder="Email address">
+        </div>
+
+        <div style="margin-bottom:10px">
+          <input class="input" name="subject" placeholder="Subject (optional)">
+        </div>
+
+        <div style="margin-bottom:10px">
+          <textarea name="message" placeholder="Your message"></textarea>
+        </div>
+
+        <button class="btn" type="submit">Send Message</button>
+      </form>
+      <p style="color:var(--muted); margin-top:12px">Note: This is a demo form with client-side validation for the UGC 1101 project.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer"><small>© 2025 Brown Bean Coffee</small></footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

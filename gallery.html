@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Gallery - Brown Bean</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap" style="max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between">
+      <div class="brand">Brown Bean Coffee</div>
+      <nav class="navlinks">
+        <a href="index.html">Home</a>
+        <a href="offers.html">Offers</a>
+        <a href="order.html">Order</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="controls"><button id="darkToggle" class="btn">Dark Mode</button></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section card">
+      <h1>Gallery</h1>
+      <p>Click thumbnails to open a larger view (demo).</p>
+      <div class="gallery-grid" style="margin-top:12px">
+        <img src="roasted-cofee-beans.jpg" alt="Roasted Coffee Beans">
+        <img src="muffins.jpg" alt="Muffins">
+        <img src="mocha-latte.jpg" alt="Mocha Latte">
+        <img src="latte-art.jpg" alt="Latte Art">
+        <img src="latte.jpg" alt="Latte">
+        <img src="iced-coffee.jpg" alt="Iced Coffee">
+        <img src="croissant.jpg" alt="Croissant">
+        <img src="coffees-shop.jpg" alt="Coffee Shop">
+        <img src="caramel-latte.jpg" alt="Caramel Latte">
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><small>© 2025 Brown Bean Coffee</small></footer>
+
+  <script src="scripts.js"></script>
+  <script>
+    // simple lightbox demo
+    document.querySelectorAll('.gallery-grid img').forEach(img=>{
+      img.style.cursor = 'zoom-in';
+      img.addEventListener('click', ()=>{
+        const overlay = document.createElement('div');
+        overlay.style.position='fixed'; overlay.style.inset=0; overlay.style.background='rgba(0,0,0,.8)';
+        overlay.style.display='flex'; overlay.style.alignItems='center'; overlay.style.justifyContent='center';
+        overlay.style.zIndex=200;
+        const large = document.createElement('img');
+        large.src = img.src; large.style.maxWidth='90%'; large.style.maxHeight='90%'; large.style.borderRadius='8px';
+        overlay.appendChild(large);
+        overlay.addEventListener('click', ()=> overlay.remove());
+        document.body.appendChild(overlay);
+      });
+    });
+  </script>
+</body>
+</html>
